@@ -3,12 +3,17 @@
 <h3 align="center">Python Full Stack Developer | Computer Science Graduate | Problem Solver | Freelance Web Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Freelance+Web+Developer;100+Days+of+Python;Building+Real+World+Projects;Learn+Build+Improve+Repeat" alt="Typing Animation"/>
+  <b>💻 Developer · 🚀 Builder · 📚 Continuous Learner</b>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VISHWASM-001&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/VISHWASM-001?style=for-the-badge&logo=github" alt="Followers"/>
+  <a href="https://www.linkedin.com/in/vishwas-m01/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/VISHWASM-001">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Open_To_Work-2EA44F?style=for-the-badge" alt="Open to Work"/>
 </p>
 
 ---
@@ -63,29 +68,30 @@
 
 ### 🌐 Click India Pest Control
 
+![Status](https://img.shields.io/badge/Status-Live-success?style=flat-square)
+![Type](https://img.shields.io/badge/Project-Freelance-blue?style=flat-square)
+
 A live client website developed to establish an online presence and showcase professional pest control services.
 
 **Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Visit-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://clickindiapestcontrol.com)
-
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/VISHWASM-001/ClickIndiaPestControl)
-
----
+🔗 [Live Website](https://clickindiapestcontrol.com) · [Source Code](https://github.com/VISHWASM-001/ClickIndiaPestControl)
 
 ### 🏫 Anagha Educational & Welfare Trust
+
+![Status](https://img.shields.io/badge/Status-Live-success?style=flat-square)
+![Type](https://img.shields.io/badge/Project-Freelance-blue?style=flat-square)
 
 A responsive website developed for an educational and welfare organisation to showcase its initiatives, activities and services.
 
 **Tech Stack:** HTML, CSS, JavaScript
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Visit-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anagha-trust.org)
-
----
+🔗 [Live Website](https://anagha-trust.org)
 
 ### 🚗 GroupCars | Group-Buying Car Platform
 
 ![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Type](https://img.shields.io/badge/Project-Full_Stack-blue?style=flat-square)
 
 A full-stack application designed to connect customers interested in purchasing the same car configuration through group buying.
 
@@ -96,13 +102,12 @@ A full-stack application designed to connect customers interested in purchasing 
 - Customer registration and authentication
 - Vehicle catalogue and search filters
 - Group buying and membership management
-- Customer dashboard
-- Custom admin dashboard
+- Customer and administrator dashboards
 - Dealer quotation management
 - Savings and platform fee calculations
 - Purchase tracking
 
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/VISHWASM-001/Group_Cars)
+🔗 [Source Code](https://github.com/VISHWASM-001/Group_Cars)
 
 ---
 
@@ -110,11 +115,15 @@ A full-stack application designed to connect customers interested in purchasing 
 
 ### 🔥 100 Days of Python Challenge
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black)
+![Status](https://img.shields.io/badge/Challenge-In_Progress-blue?style=flat-square)
+
 A personal coding challenge focused on improving problem-solving skills, algorithmic thinking and Python programming through consistent daily practice.
 
-![Progress](https://img.shields.io/badge/Challenge_Progress-16%2F100-blueviolet?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
+**Challenge Progress:**
+
+`████░░░░░░░░░░░░░░░░` 16 / 100 Days
 
 **Focus Areas:**
 
@@ -126,11 +135,12 @@ A personal coding challenge focused on improving problem-solving skills, algorit
 - Algorithm Optimization
 - Time and Space Complexity
 
-[![Explore Solutions](https://img.shields.io/badge/Explore_My_Solutions-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/VISHWASM-001/100-Days-of-Python)
-
----
+🔗 [Explore My Python Solutions](https://github.com/VISHWASM-001/100-Days-of-Python)
 
 ### 🧩 Python Object-Oriented Programming
+
+![Python](https://img.shields.io/badge/Python-OOP-3776AB?style=flat-square&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Learning-In_Progress-orange?style=flat-square)
 
 A structured learning repository containing level-wise coding exercises and practical implementations to strengthen my understanding of Python OOP.
 
@@ -146,37 +156,40 @@ A structured learning repository containing level-wise coding exercises and prac
 - Abstraction
 - Real-world OOP implementations
 
-Learning and practising under the guidance of Charan R.
+Learning and practising under the guidance of **Charan R**.
 
-[![OOP Repository](https://img.shields.io/badge/Explore_OOP_Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/VISHWASM-001/OOPs_git)
+🔗 [Explore My OOP Repository](https://github.com/VISHWASM-001/OOPs_git)
 
 ---
 
 ## 📌 Repository Highlights
 
-| Repository | Focus Area |
-|:---|:---|
-| [100 Days of Python](https://github.com/VISHWASM-001/100-Days-of-Python) | Python, DSA and Algorithms |
-| [Python OOP](https://github.com/VISHWASM-001/OOPs_git) | Level-wise OOP Practice |
-| [Click India Pest Control](https://github.com/VISHWASM-001/ClickIndiaPestControl) | Live Client Website |
-| [GroupCars](https://github.com/VISHWASM-001/Group_Cars) | Full Stack Application |
-| [All Repositories](https://github.com/VISHWASM-001?tab=repositories) | Explore My Work |
+| Repository | Focus Area | Language |
+|:---|:---|:---|
+| [100 Days of Python](https://github.com/VISHWASM-001/100-Days-of-Python) | DSA and Algorithms | Python |
+| [Python OOP](https://github.com/VISHWASM-001/OOPs_git) | Level-wise OOP Practice | Python |
+| [Click India Pest Control](https://github.com/VISHWASM-001/ClickIndiaPestControl) | Live Client Website | Web Development |
+| [GroupCars](https://github.com/VISHWASM-001/Group_Cars) | Full Stack Application | Django and MySQL |
+
+🔗 [Explore All My Repositories](https://github.com/VISHWASM-001?tab=repositories)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
-  <img width="49%" src="./profile/languages.svg" alt="Top Languages"/>
+  <img src="https://img.shields.io/github/followers/VISHWASM-001?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/VISHWASM-001?style=for-the-badge&logo=github&label=Total%20Stars" alt="GitHub Stars"/>
 </p>
 
+I actively use GitHub to document my learning journey, maintain projects and practise version control.
 
----
-
-## 📈 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=VISHWASM-001&theme=tokyo-night&hide_border=true&area=true)
+| Activity | Link |
+|:---|:---|
+| 📚 Public Repositories | [View Repositories](https://github.com/VISHWASM-001?tab=repositories) |
+| ⭐ Starred Repositories | [View Stars](https://github.com/VISHWASM-001?tab=stars) |
+| 📈 Contributions | [View Contribution History](https://github.com/VISHWASM-001#js-contribution-activity) |
+| 🐍 Daily Coding Practice | [100 Days of Python](https://github.com/VISHWASM-001/100-Days-of-Python) |
 
 ---
 
@@ -201,10 +214,15 @@ I believe in learning through practical implementations, solving real-world prob
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishwas-m01/">LinkedIn</a> |
+  <a href="https://github.com/VISHWASM-001">GitHub</a>
+</p>
+
 ---
 
 <h3 align="center">⭐ Learn. Build. Improve. Repeat.</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer"/>
+  <i>Building today. Improving tomorrow.</i>
 </p>
