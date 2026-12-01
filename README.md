@@ -1,6 +1,6 @@
- <h1 align="center">Hi 👋, I'm Vishwas</h1>
+ <h1 align="center">Hi👋, I'm Vishwas</h1>
 
-<h3 align="center">Python Full Stack Developer | Computer Science Graduate | Problem Solver</h3>
+<h3 align="center">Python Full Stack Developer | Computer Science Graduate | Problem Solver | Freelance Web Developer  </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;100+Days+of+Python+Challenge;Building+Real+World+Projects;Always+Learning+Something+New" />
