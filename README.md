@@ -23,7 +23,7 @@
 ## 🛠️ Technical Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,django,git,github,vscode,php&perline=5" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,django,git,github,vscode,java&perline=5" />
 </p>
 
 ---
